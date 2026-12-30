@@ -131,7 +131,7 @@
     </nav>
     <header>
       <h1>Privacy Policy for Orrin</h1>
-      <p class="meta"><strong>Last updated:</strong> July 8, 2026</p>
+      <p class="meta"><strong>Last updated:</strong> December 30, 2026</p>
       <p>This Privacy Policy explains how Orrin (“Orrin”, “App”, “we”, “us”, or “our”) collects, uses, stores, shares, and protects information when you use our mobile application for Android and iOS.</p>
       <p>Orrin is operated by Individual Entrepreneur Chernysh.</p>
       <p>By using Orrin, you agree to the collection and use of information in accordance with this Privacy Policy. If you do not agree with this Privacy Policy, please do not use the App.</p>
@@ -225,12 +225,22 @@
 
       <h3>4.5 Push Notification Data</h3>
       <p>If you enable push notifications, we may process device push tokens and notification-related information to send reminders, updates, and app-related messages.</p>
-      <p>You can disable push notifications at any time in your device settings.</p>
+      <p>Some reminders are scheduled locally on your device. Remote push notifications use Firebase Cloud Messaging (FCM) and may include information needed to deliver workspace updates or other app messages. You can disable notifications in your device settings; disabling them may prevent some reminders or updates from reaching you.</p>
 
       <h3>4.6 AI-Related Data</h3>
       <p>Orrin may include AI-powered features, such as financial insights, analysis, explanations, recommendations, or assistant-like functionality.</p>
-      <p>When you use AI features, the information you submit or select for AI processing may be sent to third-party AI service providers for the purpose of generating responses or insights. This may include financial data, notes, transactions, budgets, goals, debts, or other user-provided content, depending on the feature you use.</p>
-      <p>You should not submit information to AI features that you do not want processed by external AI service providers.</p>
+      <p>When you use AI features, information you submit or select may be sent through our backend to OpenAI to generate responses, insights, or analysis. Depending on the feature, this may include financial data, notes, transactions, budgets, goals, debts, category information, or other user-provided content. Receipt scanning sends the image you choose to scan, along with category context, for analysis. If you use Google Wallet import, eligible notification text may also be sent for transaction recognition.</p>
+      <p>You should not submit information to AI features that you do not want processed by OpenAI. AI processing is subject to OpenAI's privacy practices and terms.</p>
+
+      <h3>4.7 Transaction Location and Maps</h3>
+      <p>If you use location features, Orrin may access your approximate or precise device location while the feature is in use to help select or attach a place to a transaction. You can also choose a place manually. If you enable automatic location for Google Wallet imports on Android, Orrin may briefly access background location for eligible recent purchases; this is not continuous location tracking. A location you save may include coordinates and a place name and may be stored with the related transaction and synced with your account.</p>
+      <p>Orrin uses Google Maps on Android and Apple MapKit on iOS to display map features. When you view or interact with a map, the relevant map provider may process map requests, coordinates shown on the map, and technical information such as your IP address under its own privacy policy. You can deny or revoke location permissions in your device settings; manual place selection may remain available.</p>
+
+      <h3>4.8 Wallet Imports, Receipt Scanning, and Other Integrations</h3>
+      <p>If you enable Google Wallet import on Android, Orrin uses Android's notification-listener access to read relevant Google Wallet notification text and timing information, including purchase details needed to prepare a transaction. This special system access is separate from permission to show Orrin notifications. You can revoke it in Android settings or turn off the import feature in Orrin.</p>
+      <p>If you use Apple Pay Shortcuts, information you provide to the Shortcut, such as the purchase amount, merchant, date, account, currency, and optional place, may be sent to Orrin to create a transaction. Orrin does not receive your payment card number through this feature.</p>
+      <p>Receipt scanning uses Google Play Services' ML Kit Document Scanner on Android or Apple's VisionKit on iOS to capture the scan. If you scan a receipt, the selected image may then be processed for transaction details as described in section 4.6. If you select images for profile, workspace, or transaction content, those images may be uploaded to our storage providers as part of that content.</p>
+      <p>If you add an Orrin widget on iOS, it may display information such as your balance or upcoming transactions using data shared locally between Orrin and its widget extension. You can remove the widget or change its display settings in Orrin or iOS.</p>
     </section>
 
     <section>
@@ -239,12 +249,12 @@
       <ul>
         <li>phone numbers;</li>
         <li>date of birth;</li>
-        <li>precise GPS location;</li>
         <li>health information;</li>
-        <li>biometric data;</li>
+        <li>biometric templates or biometric authentication data;</li>
         <li>government identification numbers;</li>
         <li>payment card numbers.</li>
       </ul>
+      <p>Location is processed only when needed for location features described in section 4.7; Orrin does not continuously track your location. Biometric authentication, if enabled, is performed by your device's operating system. Orrin does not receive or store your biometric data.</p>
       <p>However, some third-party analytics, attribution, platform, or infrastructure providers may process technical information such as device identifiers, approximate location derived from IP address, advertising identifiers, or similar data, depending on their SDK behavior, platform settings, and your consent choices.</p>
     </section>
 
@@ -256,10 +266,13 @@
         <li>to create and manage user accounts;</li>
         <li>to sync user data across devices;</li>
         <li>to allow users to manage budgets, income, expenses, accounts, goals, debts, and other financial records;</li>
+        <li>to let you add locations to transactions and display location-related analytics;</li>
         <li>to enable shared workspaces and collaboration features;</li>
         <li>to process subscriptions, trials, purchases, and access to paid features;</li>
         <li>to provide customer support;</li>
         <li>to send push notifications and reminders;</li>
+        <li>to import eligible purchase information from Google Wallet notifications or user-submitted Apple Pay Shortcuts;</li>
+        <li>to scan receipts and extract transaction information when you choose to use that feature;</li>
         <li>to analyze app usage and improve the App;</li>
         <li>to detect, prevent, and fix bugs, crashes, errors, fraud, abuse, or security issues;</li>
         <li>to run remote configuration, experiments, and A/B tests;</li>
@@ -276,7 +289,7 @@
       <p>We may share or process information with the following categories of service providers:</p>
 
       <h3>7.1 Infrastructure and Backend Providers</h3>
-      <p>We use Supabase and other infrastructure services to store, sync, and manage user account and app data.</p>
+      <p>We use Supabase and related infrastructure services to authenticate users, store and sync account and app data, and process requests. User content that you choose to store in Orrin, including transaction locations and images, may be processed by these providers.</p>
 
       <h3>7.2 Analytics and Diagnostics Providers</h3>
       <p>We use Firebase Analytics, Google Analytics, and Firebase Crashlytics to understand app usage, diagnose issues, and improve Orrin.</p>
@@ -285,16 +298,22 @@
       <p>We use Apple App Store, Google Play Billing, and Adapty to manage subscriptions, free trials, purchases, and access to paid features.</p>
 
       <h3>7.4 Push Notification Providers</h3>
-      <p>We use Firebase Cloud Messaging to send push notifications.</p>
+      <p>We use Firebase Cloud Messaging to deliver remote push notifications. Local reminders are scheduled on your device and do not require a push provider.</p>
 
       <h3>7.5 AI Service Providers</h3>
-      <p>If you use AI features, selected user data may be processed by third-party AI service providers to generate responses, insights, or analysis.</p>
+      <p>We use OpenAI to process selected user data for AI features, including chat, financial insights, transaction recognition from receipt images, and eligible Google Wallet transaction recognition. Data sent depends on the feature and the content you choose to provide. OpenAI processes this information under its own privacy practices.</p>
 
-      <h3>7.6 Advertising and Attribution Partners</h3>
+      <h3>7.6 Maps and Other Data Providers</h3>
+      <p>Map features use Google Maps on Android and Apple MapKit on iOS. Android receipt capture uses Google Play Services' ML Kit Document Scanner; iOS receipt capture uses Apple's VisionKit. We also use Clearbit for company search suggestions, Logo.dev to retrieve company logos, and the @fawazahmed0/currency-api distributed through jsDelivr to retrieve currency information and exchange rates. When you use these features, the relevant provider may receive the associated search term, company domain, currency code, map coordinates, and technical request information as needed to provide the feature. Scanned images are sent to OpenAI only when you submit them for receipt analysis.</p>
+
+      <h3>7.7 Invitation Email Provider</h3>
+      <p>We use Brevo to send workspace invitation and access emails. This may require sharing the recipient's email address and information about the invitation, such as the workspace and access role.</p>
+
+      <h3>7.8 Advertising and Attribution Partners</h3>
       <p>Orrin does not display third-party ads inside the App and does not use personalized advertising inside the App.</p>
       <p>However, we may use Google Ads and related analytics or attribution tools to measure advertising campaign performance, conversions, subscriptions, trials, or purchases. Some analytics or attribution data may be shared with Google or related service providers for measurement, attribution, fraud prevention, and campaign optimization.</p>
 
-      <h3>7.7 Legal and Safety Reasons</h3>
+      <h3>7.9 Legal and Safety Reasons</h3>
       <p>We may disclose information if required to do so by law or if we believe that such action is necessary to:</p>
       <ul>
         <li>comply with legal obligations;</li>
