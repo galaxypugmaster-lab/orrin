@@ -1,6 +1,6 @@
 const SITE_CONFIG = {
   supportEmail: "support@budge-app.info",
-  appStoreUrl: "",
+  appStoreUrl: "https://apps.apple.com/ua/app/budget-expense-planner-orrin/id6760475262",
   googlePlayUrl: "https://play.google.com/store/apps/details?id=com.orrin.app"
 };
 
